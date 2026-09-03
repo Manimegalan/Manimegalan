@@ -15,6 +15,15 @@ Highly skilled Full Stack Web Developer with strong expertise in JavaScript ecos
 
 ## Experience
 
+### Technical Lead
+**HCLTech** – Chennai, Tamil Nadu (Client: PayPal)
+*Mar 2026 – Present*
+
+- Contributed to the migration of PayPal's account settings platform, modernizing legacy configuration services into scalable, maintainable systems.
+- Built and refactored RESTful APIs and backend services using Node.js to support the new settings architecture.
+- Developed server-rendered settings interfaces using the Next.js framework, leveraging SSR/SSG for performance and SEO.
+- Collaborated with PayPal stakeholders, QA, and cross-functional teams in an Agile environment to deliver production-ready releases.
+
 ### Full Stack Web Developer  
 **Codewave** – Bangalore, India  
 *Jan 2023 – Feb 2026*
