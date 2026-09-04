@@ -28,7 +28,7 @@ Highly skilled Full Stack Web Developer with strong expertise in JavaScript ecos
 **Codewave** – Bangalore, India  
 *Jan 2023 – Feb 2026*
 
-- Designed and developed RESTful APIs and microservices for 8+ backend projects using Node.js (Fastify, Express).
+- Architected and built complete backend systems from scratch — from system design through API implementation — for 8+ projects using Node.js (Fastify, Express).
 - Architected scalable database schemas using MongoDB (NoSQL) and PostgreSQL (SQL).
 - Built authentication & authorization systems (JWT), background jobs, event-driven services, and file-processing workflows.
 - Developed two complete frontend applications using React and TypeScript with modular, scalable architecture.
