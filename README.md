@@ -29,7 +29,7 @@ Highly skilled Full Stack Web Developer with strong expertise in JavaScript ecos
 *Jan 2023 – Feb 2026*
 
 - Architected and built complete backend systems from scratch — from system design through API implementation — for 8+ projects using Node.js (Fastify, Express).
-- Architected scalable database schemas using MongoDB (NoSQL) and PostgreSQL (SQL).
+- Designed scalable database schemas using MongoDB (NoSQL) and PostgreSQL (SQL).
 - Built authentication & authorization systems (JWT), background jobs, event-driven services, and file-processing workflows.
 - Developed two complete frontend applications using React and TypeScript with modular, scalable architecture.
 - Integrated frontend, backend, and third-party services (payment gateways, analytics, cloud services).
